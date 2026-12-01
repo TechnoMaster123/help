@@ -1,1 +1,31 @@
-<DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>HumanGeoMidterm</title>
+</head>
+<body>
+<h1 id="quiztitle">Midterm Review</h1>
+<div class="container">
+    <h2 id="question-text"></h2>
+    <div id="options-container"></div>
+    <div id="explanation-box" class="explanation-box"></div>
+    <button id="next-btn" class="next-btn">Next Question</button>
+</div>
+
+<script>
+    const quizData = [
+        {
+            type: "multiple",
+            question: "How do you find the doubling time of a country?",
+            options: ["NIR/10","NIR/100","NIR/7","NIR/CBR","70/NIR"],
+            correct: 4,
+            explanation: "To find the doubling time of a country, you must divide 70 by the natural increase rate."
+        },    
+    ];
+</script>
+<script src="quizlogic.js"></script>
+</body>
+</html
