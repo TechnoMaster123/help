@@ -18,12 +18,197 @@
 <script>
     const quizData = [
         {
-            type: "multiple",
-            question: "How do you find the doubling time of a country?",
-            options: ["NIR/10","NIR/100","NIR/7","NIR/CBR","70/NIR"],
-            correct: 4,
-            explanation: "To find the doubling time of a country, you must divide 70 by the natural increase rate."
-        },    
+        type: "multiple",
+        question: "What is the difference between a place's site and its situation?",
+        options: [
+            "Site is its external trade network; situation is its latitude and longitude",
+            "Site is its internal physical and human characteristics; situation is its external connectivity to other places",
+            "Site is its perceptual identity; situation is its official legal boundary",
+            "Site refers to large-scale maps; situation refers to small-scale maps"
+        ],
+        correct: 1,
+        explanation: "Site describes internal features like climate, topography, and infrastructure, while situation describes external connectivity to trade and transport networks (e.g., Singapore along the Strait of Malacca)."
+    },
+    {
+        type: "multiple",
+        question: "Which map projection severely exaggerates polar land areas like Greenland while preserving true compass direction for marine navigation?",
+        options: [
+            "Gall-Peters",
+            "Robinson",
+            "Mercator",
+            "Goode Homolosine"
+        ],
+        correct: 2,
+        explanation: "The Mercator projection preserves shape and true compass direction—making it ideal for marine navigation—but heavily distorts and enlarges land areas near the poles."
+    },
+    {
+        type: "multiple",
+        question: "A region organized around a central node linked by transit, communication, or commerce (such as a TV broadcast area or airport hub) is called a:",
+        options: [
+            "Formal (uniform) region",
+            "Functional (nodal) region",
+            "Perceptual (vernacular) region",
+            "Physiological region"
+        ],
+        correct: 1,
+        explanation: "Functional (nodal) regions are defined by connections and interactions radiating outward from a central hub or node."
+    },
+    {
+        type: "multiple",
+        question: "Which geographic theory argues that the physical environment sets limits, but humans choose from many possibilities using technology?",
+        options: [
+            "Environmental determinism",
+            "Distance decay",
+            "Possibilism",
+            "Sequent occupance"
+        ],
+        correct: 2,
+        explanation: "Possibilism rejects outdated environmental determinism by recognizing that human innovation and technology allow societies to adapt to and overcome environmental constraints."
+    },
+    {
+        type: "multiple",
+        question: "Which geospatial tool layers spatial data for analysis, as opposed to capturing satellite imagery or triangulating coordinates?",
+        options: [
+            "GPS (Global Positioning System)",
+            "Remote Sensing",
+            "GIS (Geographic Information Systems)",
+            "Toponymic mapping"
+        ],
+        correct: 2,
+        explanation: "GIS layers multiple types of spatial data for analysis, whereas Remote Sensing captures satellite/aerial imagery and GPS triangulates exact coordinates."
+    },
+
+    // Chapter 2: Population and Health
+    {
+        type: "multiple",
+        question: "Which population density measurement divides total population by arable land area to measure pressure on farmland?",
+        options: [
+            "Arithmetic density",
+            "Physiological density",
+            "Agricultural density",
+            "Dependency ratio"
+        ],
+        correct: 1,
+        explanation: "Physiological density (Total Population ÷ Arable Land Area) shows how many people each unit of farmland must support, such as Egypt's high concentration along the Nile Valley."
+    },
+    {
+        type: "multiple",
+        question: "How is the Rate of Natural Increase (RNI) calculated?",
+        options: [
+            "(CBR − CDR) ÷ 10",
+            "70 ÷ (CBR + CDR)",
+            "(Births + Immigration) − (Deaths + Emigration)",
+            "Total Population ÷ Arable Land"
+        ],
+        correct: 0,
+        explanation: "RNI is calculated as (Crude Birth Rate − Crude Death Rate) ÷ 10 to express annual natural population growth as a percentage, excluding migration."
+    },
+    {
+        type: "multiple",
+        question: "In which stage of the Demographic Transition Model (DTM) do birth rates fall below death rates, creating an inverted pyramid and a shrinking workforce?",
+        options: [
+            "Stage 2",
+            "Stage 3",
+            "Stage 4",
+            "Stage 5"
+        ],
+        correct: 3,
+        explanation: "Stage 5 countries (such as Japan, Germany, and Italy) experience negative natural growth because their Crude Birth Rate drops below their Crude Death Rate."
+    },
+    {
+        type: "multiple",
+        question: "What is the strongest socioeconomic driver lowering Total Fertility Rates (TFR) in Stage 3 countries?",
+        options: [
+            "Pronatalist government tax bonuses",
+            "Expanding access to education and paid employment for women",
+            "Higher infant mortality rates",
+            "A return to subsistence farming"
+        ],
+        correct: 1,
+        explanation: "Expanding educational and career opportunities for women consistently drives down TFR as countries transition into Stage 3."
+    },
+    {
+        type: "multiple",
+        question: "How do Cornucopians respond to Thomas Malthus's warning that exponential population growth will outstrip arithmetic food production?",
+        options: [
+            "They argue freshwater and energy will run out before food",
+            "They advocate strict antinatalist one-child policies",
+            "They argue human innovation, like the Green Revolution, expands Earth's carrying capacity",
+            "They claim global population has already stopped growing"
+        ],
+        correct: 2,
+        explanation: "Cornucopians believe technological and agricultural innovations continuously increase food production and carrying capacity."
+    },
+
+    // Chapter 3: Migration
+    {
+        type: "multiple",
+        question: "How does periodic movement differ from cyclic movement?",
+        options: [
+            "Periodic movement is permanent relocation across an international border",
+            "Periodic movement involves longer temporary stays away from home (like college dorms or military service) before returning",
+            "Periodic movement only refers to daily commuting to work",
+            "Periodic movement is always forced by war or persecution"
+        ],
+        correct: 1,
+        explanation: "Cyclic movement involves regular, short-term returns to a home base (daily commuting, seasonal transhumance), while periodic movement involves extended temporary stays away before returning."
+    },
+    {
+        type: "multiple",
+        question: "According to the Gravity Model, which pair of cities will experience the greatest migration and spatial interaction?",
+        options: [
+            "Two small towns separated by a mountain range",
+            "Two large cities located close together",
+            "A small village and a distant megacity",
+            "Two large cities on opposite sides of the globe"
+        ],
+        correct: 1,
+        explanation: "The Gravity Model predicts higher interaction between larger populations that are closer in distance."
+    },
+    {
+        type: "multiple",
+        question: "A migrant traveling from Central America to the United States stops permanently in Mexico after finding a well-paying job there. This is an example of an:",
+        options: [
+            "Intervening obstacle",
+            "Intervening opportunity",
+            "Environmental push factor",
+            "Counter-stream"
+        ],
+        correct: 1,
+        explanation: "An intervening opportunity is a favorable economic or social prospect encountered along a migration route that halts movement before reaching the original destination."
+    },
+    {
+        type: "multiple",
+        question: "What is the key legal and geographic distinction between a refugee and an Internally Displaced Person (IDP)?",
+        options: [
+            "Refugees migrate for economic reasons; IDPs flee war",
+            "Refugees cross an international border; IDPs remain inside their home country's borders",
+            "IDPs hold international rights to asylum; refugees do not",
+            "Refugees move only within their own city; IDPs move across continents"
+        ],
+        correct: 1,
+        explanation: "Both flee due to persecution or violence, but refugees cross an international border (gaining asylum rights) while IDPs remain displaced within their own country."
+    },
+    {
+        type: "multiple",
+        question: "How did the U.S. Immigration and Nationality Act of 1965 change American immigration patterns?",
+        options: [
+            "It established strict quotas favoring Northern and Western Europeans",
+            "It abolished national-origins quotas, shifting immigration primarily toward Latin America and Asia",
+            "It banned family reunification visas",
+            "It sparked the Great Migration from the rural South to Northern cities"
+        ],
+        correct: 1,
+        explanation: "The 1965 Act ended the discriminatory 1920s national-origins quotas and prioritized family reunification and skilled labor, dramatically increasing immigration from Latin America and Asia."
+    },
+
+    // Chapter 4: Local Culture, Popular Culture, and Cultural Landscapes
+    {
+        type: "multiple",
+        question: "How does popular culture primarily diffuse compared to local (folk) culture?",
+        options: [
+            "Popular culture diffuses slowly via relocation diffusion; local culture diffuses rapidly via hierarchical diffusion",
+            "Popular culture diffuses rapidly via hierarchical and contagious diffusion; local culture diffuses slowly via relocation diffusion",    
     ];
 </script>
 <script src="quizlogic.js"></script>
