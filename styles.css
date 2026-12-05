@@ -19,6 +19,7 @@ h1,h2,h3 {
 .imgcontainer a {
     width: 35%;
     aspect-ratio: 4/3;
+    display: block;
 }
 img {
     object-fit: cover;
