@@ -11,10 +11,6 @@ h1,h2,h3 {
 }
 
 /* img styling */
-.imgcontainer a {
-    width: 35%;
-    display: block;
-}
 img {
     height: 23%;
     width: 23%;
