@@ -20,6 +20,8 @@ img {
     width: 23%;
     border: 5px solid black;
     border-radius: 5px;
+    display: flex;
+    justify-content: center;
 }
 img:hover {
     border: 5px solid blue;
