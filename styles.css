@@ -17,6 +17,7 @@ h1,h2,h3 {
     gap: 10px;
 }
 img {
+    object-fit: cover;
     height: 23%;
     width: 23%;
     border: 5px solid black;
