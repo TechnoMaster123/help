@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>Subject Title</title>
+    <title>Biology</title>
 </head>
 <body>
-<h1 id="quiztitle">Subject Title</h1>
+<h1 id="quiztitle">Biology Midterm</h1>
 <div class="container">
     <h1 id="question-text"></h1>
     <div id="options-container"></div>
@@ -16,324 +16,320 @@
 </div>
     <script>
         const quizData[
-        { 
-            type: "text", 
-            question: "Define the Endosymbiotic Theory", 
-            explanation: "The Endosymbiotic Theory is when a larger prokaryotic cell <strong>engulfs</strong> a smaller prokaryote and shows a theory of how eukaryotic cells are formed." 
-        },
-        { 
-            type: "multiple", 
-            question: "Which sequence correctly arranges biological organization from the simplest level to the most complex?", 
-            options: [ 
-                "Tissue -> Cell -> Organ -> Organ System -> Organism", 
-                "Molecule -> Organelle -> Cell -> Tissue -> Organ", 
-                "Organelle -> Molecule -> Tissue -> Cell -> Organ", 
-                "Population -> Community -> Ecosystem -> Organism -> Biosphere" 
-            ], 
-            correct: 1, 
-            explanation: "Life builds up from smaller components: molecules form organelles, organelles make up cells, cells group into tissues, and tissues form organs." 
-        },
-        { 
-            type: "text", 
-            question: "Compare how autotrophs and heterotrophs acquire energy, and explain what happens to that energy as it moves through an ecosystem.", 
-            explanation: "Autotrophs (producers) make their own chemical energy from sunlight via photosynthesis, whereas heterotrophs (consumers) must eat other organisms for energy. Energy flows one way through ecosystems and is eventually lost as heat." 
-        },
-        { 
-            type: "multiple", 
-            question: "If two organisms belong to the same Family, which of the following taxonomic levels must they also share?", 
-            options: [ 
-                "Genus and Species", 
-                "Species only", 
-                "Order, Class, and Phylum", 
-                "Genus only" 
-            ], 
-            correct: 2, 
-            explanation: "Taxonomic ranks are nested. Because Order, Class, and Phylum are broader categories above Family, any two organisms in the same Family automatically share all broader classifications." 
-        },
-        { 
-            type: "text", 
-            question: "How do the cells of organisms in Domain Eukarya fundamentally differ from those in Domains Bacteria and Archaea?",
-            explanation: "Eukaryotic cells contain a membrane-bound nucleus and other specialized organelles, while Bacteria and Archaea are prokaryotic, meaning their DNA is not enclosed in a nucleus and they lack membrane-bound organelles." 
-        },
-        { 
-            type: "multiple", 
-            question: "Which statement best defines biological evolution?", 
-            options: [ 
-                "An individual organism changing its traits during its lifetime to survive", 
-                "The sudden appearance of completely new species without ancestors", 
-                "The process of populations changing genetically over generations through descent with modification", 
-                "The deliberate effort by animals to adapt to harsh climates" 
-            ], 
-            correct: 2, 
-            explanation: "Evolution occurs in populations over generations (descent with modification), not within a single individual's lifespan." 
-        },
-        { 
-            type: "text", 
-            question: "How do shared features and DNA sequences provide evidence for descent with modification?(natural selection)", 
-            explanation: "Shared DNA and similar bone structures (like the forelimbs of humans, whales, and bats) show that different species inherited these traits from a common ancestor, which were then modified over time to suit different environments." 
-        },
-        { 
-            type: "multiple", 
-            question: "Which 19th-century naturalist proposed natural selection as the primary mechanism for evolution?", 
-            options: [ 
-                "Louis Pasteur", 
-                "Gregor Mendel", 
-                "Carl Linnaeus", 
-                "Charles Darwin" 
-            ], 
-            correct: 3, 
-            explanation: "Charles Darwin introduced the mechanism of natural selection in his 1859 book, On the Origin of Species." 
-        },
-        { 
-            type: "multiple", 
-            question: "Why is heritable variation among individuals essential for natural selection to occur?", 
-            options: [ 
-                "It ensures every individual in a population has an identical chance of survival", 
-                "It prevents populations from ever adapting to new predators", 
-                "It provides the differing traits that allow some individuals to survive and reproduce better than others", 
-                "It allows organisms to choose which mutations they pass to their offspring" 
-            ], 
-            correct: 2,
-            explanation: "Without inherited differences in traits, no individual would have a survival or reproductive advantage over another, and the population could not evolve." 
-        },
-        { 
-            type: "text", 
-            question: "Imagine a population of beetles living on dark tree bark where birds eat the most visible beetles. Explain how natural selection shifts the population's traits over several generations.", 
-            explanation: "Darker beetles blend into the bark better than lighter ones, making them less likely to be eaten. Because they survive longer and reproduce more, they pass their dark-color genes to their offspring, increasing the frequency of dark beetles over time." 
-        },
-        { 
-            type: "multiple", 
-            question: "Which scientist concluded that all plants are made of cells?", 
-            options: [ 
-                "Hooke", 
-                "Virchow", 
-                "Schwann", 
-                "Shleiden" 
-            ], 
-            correct: 3, 
-            explanation: "Hooke first termed the name cell, Virchow was the first to abserve cell reproduction, and Schwann concluded all animals are made of cells." 
-        },
-        { 
-            type: "text", 
-            question: "Using the metric system, convert 4.5 liters into milliliters (mL), kiloliters (kL), and centiliters (cL).", 
-            explanation: "4.5 L = 4,500 mL (multiply by 10^3); 0.0045 kL (divide by 10^3); 450 cL (multiply by 10^2)." 
-        },
-        { 
-            type: "multiple", 
-            question: "A researcher tests a new fertilizer on tomato plants by giving half the plants the fertilizer and half plain water. What is the role of the plain-water group?", 
-            options: [ 
-                "It acts as the dependent variable", 
-                "It introduces a second independent variable", 
-                "It proves the fertilizer works without needing measurements", 
-                "It serves as the control group to provide a baseline for comparison" 
-            ], 
-            correct: 3, 
-            explanation: "The control group receives no experimental treatment, allowing scientists to see what happens under normal conditions and isolate the effect of the fertilizer." 
-        },
-        { 
-            type: "text", 
-            question: "You notice a plant's leaves are wilting and conclude it needs water, so you predict that watering it will make the leaves firm again within two hours. Identify the observation, inference, and hypothesis in this scenario.", 
-            explanation: "Observation: The leaves are wilting. Inference: The plant needs water. Hypothesis: Watering the plant will cause the leaves to become firm again within two hours." 
-        },
-        { 
-            type: "multiple", 
-            question: "A student tracks the daily height of a sunflower over 30 days. Which type of graph is best suited to display this data?", 
-            options: [ 
-                "Pie chart", 
-                "Line graph", 
-                "Scatter plot of unrelated categories", 
-                "Bar graph" 
-            ], 
-            correct: 1, 
-            explanation: "A line graph is ideal for showing continuous change over a period of time." 
-        },
-        { 
-            type: "text", 
-            question: "Explain the difference between an element and a compound, and classify pure gold (Au) and carbon dioxide (CO2) into the correct categories.", 
-            explanation: "An element consists of only one type of atom and cannot be broken down chemically, whereas a compound contains two or more different elements chemically bonded together. Pure gold (Au) is an element; carbon dioxide (CO2) is a compound." 
-        },
-        { 
-            type: "multiple", 
-            question: "When you step outside on a hot day and begin to sweat to keep your body temperature around 37°C, which property of life are you demonstrating?", 
-            options: [ 
-                "Evolutionary adaptation", 
-                "Regulation (homeostasis)", 
-                "Growth and development", 
-                "Reproduction" 
-            ], 
-            correct: 1, 
-            explanation: "Regulation (homeostasis) is the ability of an organism to maintain stable internal conditions despite changes in the external environment." 
-        },
-        { 
-            type: "text", 
-            question: "Explain the difference between a biological community and an ecosystem, using a forest pond as an example.", 
-            explanation: "A community includes only the living organisms interacting in the pond (fish, frogs, algae, insects), while an ecosystem includes both the living community and the nonliving (abiotic) physical factors (water, sunlight, rocks, temperature)." 
-        },
-        { 
-            type: "multiple", 
-            question: "What happens to the majority of energy as it transfers from producers to primary consumers and then to secondary consumers?", 
-            options: [ 
-                "It is recycled back to the sun", 
-                "It is lost to the environment as heat", 
-                "It increases at each trophic level", 
-                "It is converted entirely into new atoms" 
-            ], 
-            correct: 1,
-            explanation: "During metabolic processes and energy transfers between trophic levels, most energy is dissipated as heat, which is why ecosystems require continuous energy input." 
-        },
-        { 
-            type: "text", 
-            question: "Write out the 8 levels of taxonomic classification in order from broadest to most specific.", 
-            explanation: "Order: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species." 
-        },
-        { 
-            type: "multiple", 
-            question: "Which of the following kingdoms is NOT part of Domain Eukarya?", 
-            options: [ 
-                "Plantae", 
-                "Archaea", 
-                "Fungi", 
-                "Animalia" 
-            ], 
-            correct: 1, 
-            explanation: "Archaea is its own separate prokaryotic domain. Domain Eukarya includes plants, animals, fungi, and protists." 
-        },
-        { 
-            type: "text", 
-            question: "Why are organisms in Domain Archaea often referred to as 'extremophiles'?", 
-            explanation: "Many species of Archaea thrive in extreme environments where most other life cannot survive, such as boiling hot springs, deep-sea hydrothermal vents, and hypersaline lakes."
-        },
-        {
-            type: "multiple",
-            question: "Which pair of organisms shares the closest evolutionary relationship based on taxonomy?",
-            options: [
-                "Two organisms in the same Class but different Orders",
-                "Two organisms in the same Phylum but different Classes",
-                "Two organisms in the same Genus but different Species",
-                "Two organisms in the same Kingdom but different Phyla"
+            { 
+                type: "text", 
+                question: "Define the Endosymbiotic Theory", 
+                explanation: "The Endosymbiotic Theory is when a larger prokaryotic cell <strong>engulfs</strong> a smaller prokaryote and shows a theory of how eukaryotic cells are formed." 
+            },
+            { 
+                type: "multiple", 
+                question: "Which sequence correctly arranges biological organization from the simplest level to the most complex?", 
+                options: [ 
+                    "Tissue -> Cell -> Organ -> Organ System -> Organism", 
+                    "Molecule -> Organelle -> Cell -> Tissue -> Organ", 
+                    "Organelle -> Molecule -> Tissue -> Cell -> Organ", 
+                    "Population -> Community -> Ecosystem -> Organism -> Biosphere" 
+                ], 
+                correct: 1, 
+                explanation: "Life builds up from smaller components: molecules form organelles, organelles make up cells, cells group into tissues, and tissues form organs." 
+            },
+            { 
+                type: "text", 
+                question: "Compare how autotrophs and heterotrophs acquire energy, and explain what happens to that energy as it moves through an ecosystem.", 
+                explanation: "Autotrophs (producers) make their own chemical energy from sunlight via photosynthesis, whereas heterotrophs (consumers) must eat other organisms for energy. Energy flows one way through ecosystems and is eventually lost as heat." 
+            },
+            { 
+                type: "multiple", 
+                question: "If two organisms belong to the same Family, which of the following taxonomic levels must they also share?", 
+                options: [ 
+                    "Genus and Species", 
+                    "Species only", 
+                    "Order, Class, and Phylum", 
+                    "Genus only" 
+                ], 
+                correct: 2, 
+                explanation: "Taxonomic ranks are nested. Because Order, Class, and Phylum are broader categories above Family, any two organisms in the same Family automatically share all broader classifications." 
+            },
+            { 
+                type: "text", 
+                question: "How do the cells of organisms in Domain Eukarya fundamentally differ from those in Domains Bacteria and Archaea?",
+                explanation: "Eukaryotic cells contain a membrane-bound nucleus and other specialized organelles, while Bacteria and Archaea are prokaryotic, meaning their DNA is not enclosed in a nucleus and they lack membrane-bound organelles." 
+            },
+            { 
+                type: "multiple", 
+                question: "Which statement best defines biological evolution?", 
+                options: [ 
+                    "An individual organism changing its traits during its lifetime to survive", 
+                    "The sudden appearance of completely new species without ancestors", 
+                    "The process of populations changing genetically over generations through descent with modification", 
+                    "The deliberate effort by animals to adapt to harsh climates" 
+                ], 
+                correct: 2, 
+                explanation: "Evolution occurs in populations over generations (descent with modification), not within a single individual's lifespan." 
+            },
+            { 
+                type: "text", 
+                question: "How do shared features and DNA sequences provide evidence for descent with modification?(natural selection)", 
+                explanation: "Shared DNA and similar bone structures (like the forelimbs of humans, whales, and bats) show that different species inherited these traits from a common ancestor, which were then modified over time to suit different environments." 
+            },
+            { 
+                type: "multiple", 
+                question: "Which 19th-century naturalist proposed natural selection as the primary mechanism for evolution?", 
+                options: [ 
+                    "Louis Pasteur", 
+                    "Gregor Mendel", 
+                    "Carl Linnaeus", 
+                    "Charles Darwin" 
+                ], 
+                correct: 3, 
+                explanation: "Charles Darwin introduced the mechanism of natural selection in his 1859 book, On the Origin of Species." 
+            },
+            { 
+                type: "multiple", 
+                question: "Why is heritable variation among individuals essential for natural selection to occur?", 
+                options: [ 
+                    "It ensures every individual in a population has an identical chance of survival", 
+                    "It prevents populations from ever adapting to new predators", 
+                    "It provides the differing traits that allow some individuals to survive and reproduce better than others", 
+                    "It allows organisms to choose which mutations they pass to their offspring" 
+                ], 
+                correct: 2,
+                explanation: "Without inherited differences in traits, no individual would have a survival or reproductive advantage over another, and the population could not evolve." 
+            },
+            { 
+                type: "text", 
+                question: "Imagine a population of beetles living on dark tree bark where birds eat the most visible beetles. Explain how natural selection shifts the population's traits over several generations.", 
+                explanation: "Darker beetles blend into the bark better than lighter ones, making them less likely to be eaten. Because they survive longer and reproduce more, they pass their dark-color genes to their offspring, increasing the frequency of dark beetles over time." 
+            },
+            { 
+                type: "multiple", 
+                question: "Which scientist concluded that all plants are made of cells?", 
+                options: [ 
+                    "Hooke", 
+                    "Virchow", 
+                    "Schwann", 
+                    "Shleiden" 
+                ], 
+                correct: 3, 
+                explanation: "Hooke first termed the name cell, Virchow was the first to abserve cell reproduction, and Schwann concluded all animals are made of cells." 
+            },
+            { 
+                type: "text", 
+                question: "Using the metric system, convert 4.5 liters into milliliters (mL), kiloliters (kL), and centiliters (cL).", 
+                explanation: "4.5 L = 4,500 mL (multiply by 10^3); 0.0045 kL (divide by 10^3); 450 cL (multiply by 10^2)." 
+            },
+            { 
+                type: "multiple", 
+                question: "A researcher tests a new fertilizer on tomato plants by giving half the plants the fertilizer and half plain water. What is the role of the plain-water group?", 
+                options: [ 
+                    "It acts as the dependent variable", 
+                    "It introduces a second independent variable", 
+                    "It proves the fertilizer works without needing measurements", 
+                    "It serves as the control group to provide a baseline for comparison" 
+                ], 
+                correct: 3, 
+                explanation: "The control group receives no experimental treatment, allowing scientists to see what happens under normal conditions and isolate the effect of the fertilizer." 
+            },
+            { 
+                type: "text", 
+                question: "You notice a plant's leaves are wilting and conclude it needs water, so you predict that watering it will make the leaves firm again within two hours. Identify the observation, inference, and hypothesis in this scenario.", 
+                explanation: "Observation: The leaves are wilting. Inference: The plant needs water. Hypothesis: Watering the plant will cause the leaves to become firm again within two hours." 
+            },
+            { 
+                type: "multiple", 
+                question: "A student tracks the daily height of a sunflower over 30 days. Which type of graph is best suited to display this data?", 
+                options: [ 
+                    "Pie chart", 
+                    "Line graph", 
+                    "Scatter plot of unrelated categories", 
+                    "Bar graph" 
+                ], 
+                correct: 1, 
+                explanation: "A line graph is ideal for showing continuous change over a period of time." 
+            },
+            { 
+                type: "text", 
+                question: "Explain the difference between an element and a compound, and classify pure gold (Au) and carbon dioxide (CO2) into the correct categories.", 
+                explanation: "An element consists of only one type of atom and cannot be broken down chemically, whereas a compound contains two or more different elements chemically bonded together. Pure gold (Au) is an element; carbon dioxide (CO2) is a compound." 
+            },
+            { 
+                type: "multiple", 
+                question: "When you step outside on a hot day and begin to sweat to keep your body temperature around 37°C, which property of life are you demonstrating?", 
+                options: [ 
+                    "Evolutionary adaptation", 
+                    "Regulation (homeostasis)", 
+                    "Growth and development", 
+                    "Reproduction" 
+                ], 
+                correct: 1, 
+                explanation: "Regulation (homeostasis) is the ability of an organism to maintain stable internal conditions despite changes in the external environment." 
+            },
+            { 
+                type: "text", 
+                question: "Explain the difference between a biological community and an ecosystem, using a forest pond as an example.", 
+                explanation: "A community includes only the living organisms interacting in the pond (fish, frogs, algae, insects), while an ecosystem includes both the living community and the nonliving (abiotic) physical factors (water, sunlight, rocks, temperature)." 
+            },
+            { 
+                type: "multiple", 
+                question: "What happens to the majority of energy as it transfers from producers to primary consumers and then to secondary consumers?", 
+                options: [ 
+                    "It is recycled back to the sun", 
+                    "It is lost to the environment as heat", 
+                    "It increases at each trophic level", 
+                    "It is converted entirely into new atoms" 
+                ], 
+                correct: 1,
+                explanation: "During metabolic processes and energy transfers between trophic levels, most energy is dissipated as heat, which is why ecosystems require continuous energy input." 
+            },
+            { 
+                type: "text", 
+                question: "Write out the 8 levels of taxonomic classification in order from broadest to most specific.", 
+                explanation: "Order: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species." 
+            },
+            { 
+                type: "multiple", 
+                question: "Which of the following kingdoms is NOT part of Domain Eukarya?", 
+                options: [ 
+                    "Plantae", 
+                    "Archaea", 
+                    "Fungi", 
+                    "Animalia" 
+                ], 
+                correct: 1, 
+                explanation: "Archaea is its own separate prokaryotic domain. Domain Eukarya includes plants, animals, fungi, and protists." 
+            },
+            { 
+                type: "text", 
+                question: "Why are organisms in Domain Archaea often referred to as 'extremophiles'?", 
+                explanation: "Many species of Archaea thrive in extreme environments where most other life cannot survive, such as boiling hot springs, deep-sea hydrothermal vents, and hypersaline lakes."
+            },
+            {
+                type: "multiple",
+                question: "Which pair of organisms shares the closest evolutionary relationship based on taxonomy?",
+                options: [
+                    "Two organisms in the same Class but different Orders",
+                    "Two organisms in the same Phylum but different Classes",
+                    "Two organisms in the same Genus but different Species",
+                    "Two organisms in the same Kingdom but different Phyla"
+                ],
+                correct: 2,
+                explanation: "Genus is a very specific taxonomic rank just above Species, meaning organisms in the same Genus share a much more recent common ancestor than those only sharing broader ranks."
+            },
+            {
+                type: "text",
+                question: "Explain why an individual organism cannot evolve during its own lifetime, even if its environment changes drastically.",
+                explanation: "An organism is born with a fixed set of genes. While it may acclimatize to a change, evolution requires shifts in the genetic makeup (allele frequencies) of a population across multiple generations."
+            },
+            {
+                type: "multiple",
+                question: "According to Darwin's mechanism of natural selection, what causes certain traits to become more common in a population over time?",
+                options: [
+                    "Organisms consciously decide to develop helpful traits",
+                    "Individuals with advantageous heritable traits survive and reproduce at higher rates",
+                    "All individuals in a population produce the exact same number of offspring",
+                    "Mutations occur specifically to help an organism survive a new threat"
             ],
-            correct: 2,
-            explanation: "Genus is a very specific taxonomic rank just above Species, meaning organisms in the same Genus share a much more recent common ancestor than those only sharing broader ranks."
-        },
-        {
-            type: "text",
-            question: "Explain why an individual organism cannot evolve during its own lifetime, even if its environment changes drastically.",
-            explanation: "An organism is born with a fixed set of genes. While it may acclimatize to a change, evolution requires shifts in the genetic makeup (allele frequencies) of a population across multiple generations."
-        },
-        {
-            type: "multiple",
-            question: "According to Darwin's mechanism of natural selection, what causes certain traits to become more common in a population over time?",
-            options: [
-                "Organisms consciously decide to develop helpful traits",
-                "Individuals with advantageous heritable traits survive and reproduce at higher rates",
-                "All individuals in a population produce the exact same number of offspring",
-                "Mutations occur specifically to help an organism survive a new threat"
-        ],
-            correct: 1,
-            explanation: "Differential reproductive success—where individuals with traits best suited to their environment leave more offspring—drives the accumulation of adaptations."
-        },
-        {
-            type: "text",
-            question: "Describe how antibiotic resistance in bacteria is a modern example of natural selection.",
-            explanation: "Within a bacterial population, random variation may give a few bacteria resistance to an antibiotic. When the antibiotic is applied, susceptible bacteria die while resistant ones survive, multiply, and pass the resistance genes on, creating a resistant population."
-        },
-        {
-            type: "multiple",
-            question: "Which statement is an example of a valid, testable scientific hypothesis?",
-            options: [
-                "Roses are prettier than daisies",
-                "If radish seeds are exposed to 24 hours of continuous light, they will sprout faster than seeds kept in the dark",
-                "Ghost activity causes the laboratory lights to flicker at night",
-                "Why do leaves change color in the autumn?"
-        ],
-            correct: 1,
-            explanation: "A valid scientific hypothesis must be testable and falsifiable through observation or experimentation, rather than being a question, opinion, or supernatural claim."
-        },
-        {
-            type: "text",
-            question: "Convert 0.085 kilometers (km) into meters (m), decimeters (dm), and millimeters (mm).",
-            explanation: "0.085 km = 85 m (multiply by 10^3); 850 dm (multiply by 10^4); 85,000 mm (multiply by 10^6)."
-        },
-        {
-            type: "multiple",
-            question: "In an experiment testing how different amounts of sleep affect test scores, what is the independent variable?",
-            options: [
-                "The test scores achieved by the students",
-                "The difficulty of the test questions",
-                "The amount of sleep each student gets",
-                "The time of day the test is taken"
-        ],
-            correct: 2,
-            explanation: "The independent variable is the factor deliberately manipulated or changed by the researcher (amount of sleep), while the dependent variable is what is measured (test scores)."
-        },
-        {
-            type: "text",
-            question: "Why is it important for a scientist to change only one independent variable at a time during a controlled experiment?",
-            explanation: "If multiple variables are changed simultaneously, the researcher cannot determine which specific variable caused the observed results in the dependent variable."
-        },
-        {
-            type: "multiple",
-            question: "You count 14 ladybugs on a single milkweed leaf. Which type of data have you collected?",
-            options: [
-                "Quantitative observation",
-                "Qualitative observation",
-                "Scientific theory",
-                "Inference"
-        ],
-            correct: 0,
-            explanation: "Quantitative data involves numerical measurements or counts (14 ladybugs), whereas qualitative data describes non-numerical qualities like color or texture."
-        },
-        {
-            type: "text",
-            question: "A scientist measures the average beak depth of finches across five different islands. Explain why a bar graph is better than a line graph for presenting this data.",
-            explanation: "Each island is a distinct, separate category rather than a continuous variable like time. A bar graph clearly compares discrete groups, whereas a line graph implies a continuous trend between points."
-        },
-        {
-            type: "multiple",
-            question: "Which of the following is best represented using a pie chart?",
-            options: [
-                "The growth rate of a bacterial colony every hour for 12 hours",
-                "The percentage of a cell's mass made up by water, proteins, lipids, and nucleic acids",
-                "The average rainfall in five different rainforests",
-                "The relationship between temperature and enzyme reaction speed"
-        ],
-            correct: 1,
-            explanation: "Pie charts are designed to show how parts or percentages make up a whole (summing to 100%)."
-        },
-        {
-            type: "multiple",
-            question: "What parts of the cell do ALL cells have?",
-            options: [
-                "Cytoplasm, DNA, Cell Membrane, Ribosomes",
-                "Nucleus, Ribosomes, Cytoplasm, Cell Membrane",
-                "DNA, Centrioles, Rbibosomes, Cell Wall",
-                "DNA, Cytoplasm, Rough ER, DNA"
+                correct: 1,
+                explanation: "Differential reproductive success—where individuals with traits best suited to their environment leave more offspring—drives the accumulation of adaptations."
+            },
+            {
+                type: "text",
+                question: "Describe how antibiotic resistance in bacteria is a modern example of natural selection.",
+                explanation: "Within a bacterial population, random variation may give a few bacteria resistance to an antibiotic. When the antibiotic is applied, susceptible bacteria die while resistant ones survive, multiply, and pass the resistance genes on, creating a resistant population."
+            },
+            {
+                type: "multiple",
+                question: "Which statement is an example of a valid, testable scientific hypothesis?",
+                options: [
+                    "Roses are prettier than daisies",
+                    "If radish seeds are exposed to 24 hours of continuous light, they will sprout faster than seeds kept in the dark",
+                    "Ghost activity causes the laboratory lights to flicker at night",
+                    "Why do leaves change color in the autumn?"
             ],
-            correct: 0,
-            explanation: "All cells(prokaryote and eukaryote) have Cytoplasm, DNA, Cell Membrane, and Ribosomes in order to function and reproduce."
-        },
-        {
-            type: "multiple",
-            question: "How does a compound like sodium chloride (NaCl) differ from a simple mixture of sodium and chlorine?",
-            options: [
-                "A compound can be separated easily by filtering",
-                "A compound has new emergent properties different from its individual elements, bonded in a fixed ratio",
-                "A compound contains only one type of atom",
-                "A compound does not have a fixed chemical formula"
-        ],
-            correct: 1,
-            explanation: "When elements chemically bond to form a compound in a fixed ratio, they produce emergent properties entirely different from the constituent elements (e.g., explosive sodium and toxic chlorine combine to form edible table salt)."
-        },
-        {
-            type: "text",
-            question: "Identify whether each of the following is an element or a compound: Oxygen gas (O2), Glucose (C6H12O6), Iron (Fe), and Methane (CH4).",
-            explanation: "(a) Oxygen gas (O2) is an element (made of only oxygen atoms); (b) Glucose (C6H12O6) is a compound; (c) Iron (Fe) is an element; (d) Methane (CH4) is a compound."
-        }
-        {
-            type: "multiple",
-            
-        }
-    ]
+                correct: 1,
+                explanation: "A valid scientific hypothesis must be testable and falsifiable through observation or experimentation, rather than being a question, opinion, or supernatural claim."
+            },
+            {
+                type: "text",
+                question: "Convert 0.085 kilometers (km) into meters (m), decimeters (dm), and millimeters (mm).",
+                explanation: "0.085 km = 85 m (multiply by 10^3); 850 dm (multiply by 10^4); 85,000 mm (multiply by 10^6)."
+            },
+            {
+                type: "multiple",
+                question: "In an experiment testing how different amounts of sleep affect test scores, what is the independent variable?",
+                options: [
+                    "The test scores achieved by the students",
+                    "The difficulty of the test questions",
+                    "The amount of sleep each student gets",
+                    "The time of day the test is taken"
+            ],
+                correct: 2,
+                explanation: "The independent variable is the factor deliberately manipulated or changed by the researcher (amount of sleep), while the dependent variable is what is measured (test scores)."
+            },
+            {
+                type: "text",
+                question: "Why is it important for a scientist to change only one independent variable at a time during a controlled experiment?",
+                explanation: "If multiple variables are changed simultaneously, the researcher cannot determine which specific variable caused the observed results in the dependent variable."
+            },
+            {
+                type: "multiple",
+                question: "You count 14 ladybugs on a single milkweed leaf. Which type of data have you collected?",
+                options: [
+                    "Quantitative observation",
+                    "Qualitative observation",
+                    "Scientific theory",
+                    "Inference"
+            ],
+                correct: 0,
+                explanation: "Quantitative data involves numerical measurements or counts (14 ladybugs), whereas qualitative data describes non-numerical qualities like color or texture."
+            },
+            {
+                type: "text",
+                question: "A scientist measures the average beak depth of finches across five different islands. Explain why a bar graph is better than a line graph for presenting this data.",
+                explanation: "Each island is a distinct, separate category rather than a continuous variable like time. A bar graph clearly compares discrete groups, whereas a line graph implies a continuous trend between points."
+            },
+            {
+                type: "multiple",
+                question: "Which of the following is best represented using a pie chart?",
+                options: [
+                    "The growth rate of a bacterial colony every hour for 12 hours",
+                    "The percentage of a cell's mass made up by water, proteins, lipids, and nucleic acids",
+                    "The average rainfall in five different rainforests",
+                    "The relationship between temperature and enzyme reaction speed"
+            ],
+                correct: 1,
+                explanation: "Pie charts are designed to show how parts or percentages make up a whole (summing to 100%)."
+            },
+            {
+                type: "multiple",
+                question: "What parts of the cell do ALL cells have?",
+                options: [
+                    "Cytoplasm, DNA, Cell Membrane, Ribosomes",
+                    "Nucleus, Ribosomes, Cytoplasm, Cell Membrane",
+                    "DNA, Centrioles, Rbibosomes, Cell Wall",
+                    "DNA, Cytoplasm, Rough ER, DNA"
+                ],
+                correct: 0,
+                explanation: "All cells(prokaryote and eukaryote) have Cytoplasm, DNA, Cell Membrane, and Ribosomes in order to function and reproduce."
+            },
+            {
+                type: "multiple",
+                question: "How does a compound like sodium chloride (NaCl) differ from a simple mixture of sodium and chlorine?",
+                options: [
+                    "A compound can be separated easily by filtering",
+                    "A compound has new emergent properties different from its individual elements, bonded in a fixed ratio",
+                    "A compound contains only one type of atom",
+                    "A compound does not have a fixed chemical formula"
+            ],
+                correct: 1,
+                explanation: "When elements chemically bond to form a compound in a fixed ratio, they produce emergent properties entirely different from the constituent elements (e.g., explosive sodium and toxic chlorine combine to form edible table salt)."
+            },
+            {
+                type: "text",
+                question: "Identify whether each of the following is an element or a compound: Oxygen gas (O2), Glucose (C6H12O6), Iron (Fe), and Methane (CH4).",
+                explanation: "(a) Oxygen gas (O2) is an element (made of only oxygen atoms); (b) Glucose (C6H12O6) is a compound; (c) Iron (Fe) is an element; (d) Methane (CH4) is a compound."
+            }
+        ]
     </script>
     <script src="quizlogic.js"></script>
   </body>
