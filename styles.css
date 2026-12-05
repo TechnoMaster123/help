@@ -17,11 +17,11 @@ h1,h2,h3 {
     gap: 10px;
 }
 .imgcontainer a {
-    width:23%;
+    width:35%;
 img {
     object-fit: cover;
-    height: 23%;
-    width: 23%;
+    height: 100%;
+    width: 100%;
     border: 5px solid black;
     border-radius: 5px;
 }
