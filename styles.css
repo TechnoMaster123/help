@@ -11,17 +11,11 @@ h1,h2,h3 {
 }
 
 /* img styling */
-.imgcontainer {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-}
 .imgcontainer a {
     width: 35%;
     display: block;
 }
 img {
-    object-fit: cover;
     height: 23%;
     width: 23%;
     border: 5px solid black;
