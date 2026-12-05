@@ -20,12 +20,11 @@ h1,h2,h3 {
 .imgcontainer a {
     display: block;
     width: 23%;
-    height: 23%;
 }
 .imgcontainer img {
     display: block;
-    width: 23%;
-    height: 23%;
+    width: 100%;
+    height: auto;
     border: 5px solid black;
     border-radius: 5px;
 }
