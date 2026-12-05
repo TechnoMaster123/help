@@ -11,19 +11,29 @@ h1,h2,h3 {
 }
 
 /* img styling */
-img {
-    height: 23%;
-    width: 23%;
-    border: 5px solid black;
-    border-radius: 5px;
+.imgcontainer {
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
-img:hover {
+.imgcontainer a {
+    display: block;
+    width: 23%;
+    height: 23%;
+}
+.imgcontainer img {
+    display: block;
+    width: 23%;
+    height: 23%;
+    border: 5px solid black;
+    border-radius: 5px;
+}
+.imgcontainer img:hover {
     border: 5px solid blue;
     border-radius: 5px;
 }
-img:active {
+.imgcontainer img:active {
     border: 5px solid rgb(67, 230, 67);
     border-radius: 5px;
 }
