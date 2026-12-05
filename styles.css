@@ -15,7 +15,7 @@ h1,h2,h3 {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 30px;
 }
 .imgcontainer a {
     display: block;
