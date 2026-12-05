@@ -10,20 +10,22 @@ h1,h2,h3 {
     text-align: center;
 }
 
+/* img styling */
+.quizcontainer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
 img {
     height: 23%;
     width: 23%;
     border: 5px solid black;
     border-radius: 5px;
-    display: flex;
-    justify-content: center;
 }
-
 img:hover {
     border: 5px solid blue;
     border-radius: 5px;
 }
-
 img:active {
     border: 5px solid rgb(67, 230, 67);
     border-radius: 5px;
